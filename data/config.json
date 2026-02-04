@@ -1,0 +1,32 @@
+{
+  "shared": {
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json"
+    },
+    "endpoints": {
+      "login": "/auth/login",
+      "create_order": "order/create-order",
+      "all_products": "product/get-all-products",
+      "add_to_cart": "user/add-to-cart",
+      "get_orders_for_customer": "order/get-orders-for-customer/{userId}",
+      "delete_order": "order/delete-order/{orderId}"
+    },
+    "timeout": 30,
+    "retries": 3
+  },
+  "environments": {
+    "dev": {
+      "base_url": "https://rahulshettyacademy.com/api/ecom/"
+    },
+    "qa": {
+      "base_url": "https://rahulshettyacademy.com/api/ecom/"
+    },
+    "stage": {
+      "base_url": "https://rahulshettyacademy.com/api/ecom/"
+    },
+    "prod": {
+      "base_url": "https://rahulshettyacademy.com/api/ecom/"
+    }
+  }
+}

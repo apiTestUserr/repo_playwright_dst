@@ -1,0 +1,12 @@
+{
+  "order_list": {
+    "valid_order": {
+      "country": "India",
+      "productOrderedId": "{productId_from_product_list}"
+    },
+    "invalid_order": {
+      "country": "India",
+      "productOrderedId": "INVALID_PRODUCT_ID"
+    }
+  }
+}
